@@ -1,0 +1,23 @@
+# Blender project files & renders
+*.blend
+*.blend1
+*.blend2
+renders/
+projects/
+textures/
+
+# Secrets, tokens & local environment
+.env
+.env.*
+*.key
+*.pem
+*token*
+*secret*
+*credentials*
+
+# OS & caches
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
